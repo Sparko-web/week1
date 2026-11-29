@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .div1{
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    border: 1px solid #E5E7EB;
+    width: 100%;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color:#f3f4f6;
+    border-radius: 15px;
+    margin-bottom: 10px;
+  }
+
+
+  .ull{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    
+  }
+ nav ul li a{
+ text-decoration: none;
+ align-items: center;
+  cursor: pointer;
+    transition: transform 0.3s ease;
+   color: black;
+   text-align: center;
+   
+  }
+  .div2{
+    display: block;
+  }
+  .but{
+    border-radius: 20px;
+    margin-right: 10px;
+    padding: 6px 4px;
+    margin-top: 10px;
+     background-color:#f3f4f6;
+     border: 3px solid #E5E7EB;
+     cursor: pointer;
+    transition: transform 0.3s ease;
+
+  }
+  .but:hover{
+    background-color: #666;
+  }
+nav ul li a:hover{
+background-color: #E5E7EB;
+border-radius: 20px;
+padding: 18px 15px;
+}
+h1{
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+h1:hover{
+  transform: scale(1.15);
+}
+
+</style>
+</head>
+<body>
+<div class="div1">
+ <div class="div2">
+   <h1>Aarav Singh</h1><span style="color: #666;">Lorem, ipsum dolor.</span>
+ </div>
+
+  <nav class="nav1">
+    <ul class="ull">
+      <li><a href="">Home</a></li>
+      <li><a href="">About</a></li>
+      <li><a href="">Services</a></li>
+      <li><a href="">Work</a></li>
+      <li><a href="">Process</a></li>
+      <li><a href="">Testimonials</a></li>
+      <li><a href="">Contact</a></li>
+    </ul>
+    
+  </nav>
+  <button class="but">Let's Talk </button>
+</div>
+</body>
+</html>
